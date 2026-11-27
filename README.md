@@ -1,2 +1,2 @@
-# Repositorio curso Git y GirtHub
+# Repositorio curso Git y GitHub
 Reporsitorio para practicas del curso Git y GitHub
